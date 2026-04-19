@@ -2,7 +2,7 @@
 
 
 
-An adaptive Intrusion Detection System (IDS) for IoT networks using \*\*Ant Colony Optimization (ACO)\*\* to dynamically assign trust to multiple classifier variants under fault conditions.
+An adaptive Intrusion Detection System (IDS) for IoT networks using Ant Colony Optimization (ACO) to dynamically assign trust to multiple classifier variants under fault conditions.
 
 
 
@@ -10,13 +10,13 @@ An adaptive Intrusion Detection System (IDS) for IoT networks using \*\*Ant Colo
 
 
 
-Traditional N-Version Programming (NVP) systems rely on \*\*static majority voting\*\*, which fails when one classifier becomes faulty.
+Traditional N-Version Programming (NVP) systems rely on static majority voting, which fails when one classifier becomes faulty.
 
 
 
 This project introduces ACO-Voter, where:
 
-\- Each model is assigned a \*\*pheromone-based trust score\*\*
+\- Each model is assigned a pheromone-based trust score
 
 \- Trust increases when predictions agree with consensus
 
@@ -32,11 +32,11 @@ This project introduces ACO-Voter, where:
 
 
 
-\- \*\*+36.6% recall improvement under permanent fault conditions  
+\- +36.6% recall improvement under permanent fault conditions
 
-\- Faster fault isolation (≤ 183 packets)  
+\- Faster fault isolation (≤183 packets)
 
-\- Consistent gains across cross-validation  
+\- Consistent gains across cross-validation
 
 
 
@@ -50,11 +50,11 @@ ACO-Voter outperforms traditional majority voting in all tested fault scenarios.
 
 \- 3 independent models:
 
-&#x20; - Random Forest  
+&#x20; - Random Forest
 
-&#x20; - Linear SVM  
+&#x20; - Linear SVM
 
-&#x20; - MLP  
+&#x20; - MLP
 
 
 
@@ -80,15 +80,13 @@ ACO-Voter outperforms traditional majority voting in all tested fault scenarios.
 
 
 
-τᵢ(t+1) = (1 − ρ) · τᵢ(t) + Q · Jᵢ(t)
+τᵢ(t+1)=(1 − ρ)·τᵢ(t)+Q·Jᵢ(t)
 
+\- ρ = evaporation rate
 
+\- Q = reward factor
 
-\- ρ = evaporation rate  
-
-\- Q = reward factor  
-
-\- Jᵢ(t) = agreement with consensus  
+\- Jᵢ(t) = agreement with consensus
 
 
 
